@@ -1,0 +1,8 @@
+public class Main {
+    public static void main(String[] args) {
+        double nota = 9.5;
+
+        System.out.print("Olá, ");
+        System.out.printf("Sua nota foi: %.1f%n", nota);
+    }
+}
